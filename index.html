@@ -1,20 +1,21 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vecalss The Grand Voyage</title>
-<meta name="description" content="Program Superintensif Persiapan SNBT 2027 dari Vecalss Learning Academy. Desember sampai Hari-H SNBT.">
+<meta name="claude:search" content="Landing page program bimbel Superintensif SNBT 2027 The Grand Voyage dari Vecalss. Berisi fitur belajar, ekosistem platform, roadmap Januari sampai April, kalender live class Januari, jadwal mingguan, paket harga dan cicilan, daftar alumni PTN yang bisa dicari, testimoni, dan FAQ. Tampilan hijau tua dan emas bertema pelayaran.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Program Superintensif Persiapan SNBT 2027 dari Vecalss Learning Academy. Januari sampai Hari-H SNBT.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,700;62..125,800;62..125,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
-/* Base styles supplied by the artifact preview, retained for standalone hosting. */
 :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
-html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+html { scroll-padding-top: 72px; }
 body { margin: 0; padding: 0; }
 img { max-width: 100%; }
-[hidden]:not([hidden=until-found i]) { display: none !important; }
+[hidden] { display: none !important; }
 /* Layout: one long voyage — hero photo fades into deep sea green; sections are ports along a dashed route, gold marks every destination. Single dark look, by choice. */
 :root {
   --ink: #0b1310;
@@ -123,12 +124,10 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .ecosystem-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1rem; }
 .ecosystem-head h3 { font-size: clamp(1.4rem, 3.4vw, 2rem); font-weight: 900; font-stretch: 90%; text-transform: uppercase; }
 .ecosystem-head span { color: var(--mist); font-size: .9rem; }
-.ecosystem figure { margin: 0; overflow-x: auto; border-radius: var(--r); }
-.ecosystem img { display: block; width: 100%; min-width: 560px; max-width: none; border-radius: var(--r); }
 
 /* ROADMAP */
 .roadmap { background: radial-gradient(120% 80% at 100% 0%, rgba(46,92,71,.55), transparent 60%), var(--deep); }
-.route { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.25rem; list-style: none; margin: 0; padding: 0; counter-reset: port; }
+.route { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; list-style: none; margin: 0; padding: 0; counter-reset: port; }
 .route::before { content: ""; position: absolute; top: 9px; left: 9px; right: 9px; border-top: 2px dashed rgba(246,227,166,.5); }
 .port { position: relative; padding-top: 2.4rem; display: grid; gap: .45rem; align-content: start; min-width: 0; }
 .port::before { content: ""; position: absolute; top: 0; left: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--foam); box-shadow: 0 0 0 5px rgba(232,196,99,.25); }
@@ -155,12 +154,40 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 .price-intro .photo-band img { object-position: 45% 40%; }
 @media (max-width: 820px) { .price-intro { grid-template-columns: 1fr; } }
 
+
+/* ECOSYSTEM GALLERY */
+.eco-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: .75rem; }
+.eco-tile { position: relative; margin: 0; border-radius: var(--r); overflow: hidden; border: 1px solid var(--line-soft); background: #f3f6f3; grid-column: span 2; aspect-ratio: 16 / 7; min-width: 0; }
+.eco-tile img { width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block; }
+.eco-main { grid-column: 1 / -1; aspect-ratio: 16 / 8.6; border-color: var(--gold); background: var(--deep); }
+.eco-main img, .eco-main video { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block; }
+.eco-wide { grid-column: span 3; }
+.eco-tile figcaption { position: absolute; left: .7rem; bottom: .7rem; font: 700 .85rem/1 var(--f-body); background: var(--sea); color: var(--gold-hi); padding: .55rem .85rem; border-radius: 999px; box-shadow: 0 6px 18px -8px rgba(0,0,0,.6); }
+.eco-main figcaption { background: var(--gold); color: var(--ink); font-size: clamp(.9rem, 2vw, 1.15rem); left: 1rem; bottom: 1rem; padding: .75rem 1.2rem; }
+@media (max-width: 640px) { .eco-grid { grid-template-columns: 1fr 1fr; } .eco-tile, .eco-wide { grid-column: span 1; aspect-ratio: 4 / 3; } .eco-main { grid-column: 1 / -1; aspect-ratio: 4 / 3; } .eco-tile figcaption { font-size: .72rem; padding: .45rem .65rem; } }
+
+/* JANUARI MISSION */
+.mission { background: linear-gradient(180deg, var(--deep), var(--ink)); }
+.cal-scroll { overflow-x: auto; border-radius: 18px; }
+.cal { min-width: 720px; display: grid; grid-template-columns: repeat(5, 1fr); gap: .6rem; padding: 1rem; background: #ece9df; border-radius: 18px; }
+.cal-h { text-align: center; font: 800 .95rem/1 var(--f-display); color: var(--sea); padding: .3rem 0 .4rem; }
+.cal-c { border-radius: 10px; overflow: hidden; background: var(--ink); display: grid; grid-template-rows: auto 1fr; }
+.cal-d { background: #fff; color: var(--ink); display: flex; justify-content: space-between; align-items: baseline; padding: .4rem .6rem; }
+.cal-d small { font: 700 .62rem/1 var(--f-mono); letter-spacing: .04em; }
+.cal-d b { font: 800 1.35rem/1 var(--f-display); font-variant-numeric: tabular-nums; }
+.cal-b { padding: .55rem .6rem .7rem; display: grid; gap: .25rem; align-content: start; }
+.cal-b strong { font: 800 1.05rem/1.1 var(--f-display); color: var(--gold); }
+.cal-b span { font-size: .74rem; line-height: 1.35; color: var(--foam); }
+.masterclass { margin-top: 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; background: var(--gold); color: var(--ink); border-radius: 14px; padding: .8rem 1rem; }
+.masterclass b { font: 900 1.1rem/1 var(--f-display); text-transform: uppercase; }
+.masterclass span { background: var(--ink); color: var(--foam); border-radius: 999px; padding: .55rem 1rem; font-weight: 600; }
+
 /* SCHEDULE + WHO */
 .twin { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 4.5rem); }
 @media (max-width: 880px) { .twin { grid-template-columns: 1fr; } }
 .twin h2 { font-size: clamp(2rem, 4.6vw, 3.2rem); font-weight: 900; font-stretch: 88%; text-transform: uppercase; line-height: .98; margin: .9rem 0 1rem; }
 .twin .lead { color: var(--mist); margin-bottom: 1.6rem; max-width: 48ch; }
-.days { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; }
+.days { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: .6rem; }
 .day { border: 1px solid var(--line-soft); border-radius: var(--r); padding: 1.1rem .9rem; display: grid; gap: .35rem; background: var(--deep); min-width: 0; }
 .day b { font: 800 1.05rem/1 var(--f-display); }
 .day span { font: 700 1.45rem/1 var(--f-mono); color: var(--gold); font-variant-numeric: tabular-nums; }
@@ -267,14 +294,13 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 </style>
 </head>
 <body>
-
 <nav class="nav" aria-label="Utama">
   <div class="wrap">
     <a class="brand" href="#top"><b>VECALSS</b><small>LEARNING ACADEMY</small></a>
     <ul>
       <li><a href="#program">Program</a></li>
       <li><a href="#roadmap">Roadmap</a></li>
-      <li><a href="#jadwal">Jadwal</a></li>
+      <li><a href="#januari">Jadwal</a></li>
       <li><a href="#biaya">Biaya</a></li>
       <li><a href="#alumni">Alumni</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -289,21 +315,21 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <p class="hero-kicker rise">The Grand Voyage</p>
     <h1 class="rise d2"><span>Program <span class="goldgrad" style="display:inline">Superintensif</span></span><span>Persiapan SNBT 2027</span></h1>
     <div class="hero-tags rise d3">
-      <span class="tag">Desember — Hari-H SNBT</span>
+      <span class="tag">Januari — Hari-H SNBT</span>
       <span class="tag">Kelas 12, Gap, Semi Gap &amp; Seluruh Siswa SMA/K/Sederajat</span>
     </div>
     <div class="hero-cta rise d4">
       <a class="btn" href="https://bit.ly/SNBTVOYAGE2027" target="_blank" rel="noopener">Ikut Misi Belajar →</a>
       <a class="btn ghost" href="#biaya">Lihat Biaya Paket</a>
-      <p class="motto">satu <b>Pelayaran</b>, satu <b>Tujuan!</b></p>
+      <p class="motto">Masih di fundamental, satu <b>Pelayaran</b>, satu <b>Tujuan!</b></p>
     </div>
   </div>
 </header>
 
 <section class="logbook" aria-label="Ringkasan program">
   <dl class="wrap">
-    <div class="log"><dt>Berlayar</dt><dd>Des → Apr</dd></div>
-    <div class="log"><dt>Total sesi</dt><dd>112 sesi</dd></div>
+    <div class="log"><dt>Berlayar</dt><dd>Jan → Apr</dd></div>
+    <div class="log"><dt>Total sesi</dt><dd>96 sesi</dd></div>
     <div class="log"><dt>Tryout</dt><dd>3x / bulan</dd></div>
     <div class="log"><dt>Sudah terbantu</dt><dd class="gold">30.000</dd></div>
   </dl>
@@ -317,7 +343,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <h2>Ini misi menuju <span class="goldgrad">kampus impian!</span></h2>
       </div>
       <div>
-        <p>The Grand Voyage adalah program superintensif Vecalss untuk persiapan SNBT 2027. Kita berangkat bareng dari Desember dan berlayar sampai hari-H ujian.</p>
+        <p>The Grand Voyage adalah program superintensif Vecalss untuk persiapan SNBT 2027. Kita berangkat bareng dari Januari dan berlayar sampai hari-H ujian.</p>
         <p>Materi, jadwal, tutor PTN, dan komunitas sudah disiapkan. Kamu tinggal naik kapal dan ikut ritmenya.</p>
       </div>
     </div>
@@ -357,10 +383,17 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
     <div class="ecosystem">
       <div class="ecosystem-head">
-        <h3>Ekosistem belajar. <span class="goldgrad">All in one.</span></h3>
-        <span>Materi, kuis, tryout, target kampus, dan progres belajar di satu dashboard.</span>
+        <h3>Ekosistem belajar <span class="goldgrad">all-in-one</span></h3>
+        <span>Live class, video, materi, kuis &amp; try out bertingkat, sampai tutor AI.</span>
       </div>
-      <figure><img src="app.jpg" alt="Tampilan Akses Cepat di dashboard Vecalss: Materi, Kuis, Tryout, Vera AI, Notifikasi, Profil, Target Belajar, Misi Harian, Progres Belajar"></figure>
+      <div class="eco-grid">
+        <figure class="eco-tile eco-main"><video id="lcv" src="eco/liveclass.mp4" poster="eco/tutor.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video tutor Vecalss di live class (tanpa suara)"></video><figcaption>Live Class Bareng Tutor Top PTN</figcaption></figure>
+        <figure class="eco-tile eco-wide"><img src="eco/video.jpg" alt="Daftar video belajar di platform Vecalss" loading="lazy"><figcaption>Video Belajar</figcaption></figure>
+        <figure class="eco-tile eco-wide"><img src="eco/materi.jpg" alt="Halaman materi di platform Vecalss" loading="lazy"><figcaption>Materi Lengkap</figcaption></figure>
+        <figure class="eco-tile"><img src="eco/kuis.jpg" alt="Halaman kuis bertingkat" loading="lazy"><figcaption>Kuis Bertingkat</figcaption></figure>
+        <figure class="eco-tile"><img src="eco/tryout.jpg" alt="Halaman try out bertingkat" loading="lazy"><figcaption>Try Out Bertingkat</figcaption></figure>
+        <figure class="eco-tile"><img src="eco/vera.jpg" alt="Tampilan Vera AI" loading="lazy"><figcaption>Vera AI</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
@@ -370,16 +403,30 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <div class="sec-head">
       <p class="eyebrow">Roadmap #MisiMasukPTN</p>
       <h2>Peta belajar sampai <span class="goldgrad">Hari-H ujian</span></h2>
-      <p>Lima pelabuhan, satu tujuan. Tiap bulan punya misinya sendiri, biar kamu belajar dengan ritme yang konsisten.</p>
+      <p>Empat pelabuhan, satu tujuan. Tiap bulan punya misinya sendiri, biar kamu belajar dengan ritme yang konsisten.</p>
     </div>
     <figure class="photo-band"><img src="map.jpg" alt="Alumni Vecalss membaca peta bersama" loading="lazy"><figcaption>Navigasi bareng sampai tujuan</figcaption></figure>
     <ol class="route">
-      <li class="port"><span class="port-month">01 · DESEMBER</span><h3>Start The Mission</h3><span class="sub">Fondasi dimulai</span><p>Kenalan pelan-pelan sama materi dasar dan format soal tiap mapel, biar punya bekal buat bulan-bulan berikutnya.</p></li>
-      <li class="port"><span class="port-month">02 · JANUARI</span><h3>Build The Rhythm</h3><span class="sub">Cicil materi inti</span><p>Masuk materi inti, dicicil sedikit-sedikit tiap hari. Ritme bulan ini jadi modal buat bulan selanjutnya.</p></li>
-      <li class="port"><span class="port-month">03 · FEBRUARI</span><h3>Stay On Course</h3><span class="sub">Konsistensi adalah kunci</span><p>Fase paling menguji. Semangat mulai turun, tujuan masih terasa jauh. Tetap jalan, jangan berhenti di tengah.</p></li>
-      <li class="port"><span class="port-month">04 · MARET</span><h3>Level Up</h3><span class="sub">Naik ke intermediate</span><p>Soal makin variatif dan menantang. Fokusnya mengaplikasikan konsep ke berbagai bentuk soal.</p></li>
-      <li class="port"><span class="port-month">05 · APRIL</span><h3>Final Approach</h3><span class="sub">Review keseluruhan</span><p>Garis akhir kelihatan. Review semua materi dan perbanyak tryout biar terbiasa dengan tekanan waktu ujian.</p></li>
+      <li class="port"><span class="port-month">01 · JANUARI</span><h3>Build The Rhythm</h3><span class="sub">Cicil materi inti &amp; back to fundamental</span><p>Dicicil sedikit-sedikit tiap hari, bukan dikebut langsung lalu berhenti. Ritme yang kebentuk di bulan ini yang bakal jadi modal buat bulan-bulan selanjutnya.</p></li>
+      <li class="port"><span class="port-month">02 · FEBRUARI</span><h3>Stay On Course</h3><span class="sub">Konsistensi adalah kunci</span><p>Ini fase yang paling menguji, karena semangat di awal biasanya mulai menurun sementara tujuan masih terasa jauh. Yang penting tetap jalan pelan-pelan, jangan berhenti di tengah walau terasa capek.</p></li>
+      <li class="port"><span class="port-month">03 · MARET</span><h3>Level Up</h3><span class="sub">Naik ke intermediate</span><p>Setelah fondasi cukup kuat, saatnya naik ke level soal yang lebih variatif dan menantang. Fokusnya bukan cuma paham konsep lagi, tapi mulai terbiasa mengaplikasikan konsep ke berbagai bentuk soal.</p></li>
+      <li class="port"><span class="port-month">04 · APRIL</span><h3>Final Approach</h3><span class="sub">Review keseluruhan</span><p>Garis akhir sudah mulai kelihatan. Bulan ini waktunya review menyeluruh semua materi yang sudah dipelajari, sambil memperbanyak tryout biar makin terbiasa dengan tekanan waktu dan suasana ujian yang sesungguhnya.</p></li>
     </ol>
+  </div>
+</section>
+
+<section class="mission" id="januari">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Jadwal The Grand Voyage</p>
+      <h2>Januari <span class="goldgrad">mission</span></h2>
+      <p>Jadwal live class bulan pertama, lengkap dengan subtes dan tutornya. Total 28 sesi live class selama Januari 2027.</p>
+    </div>
+    <div class="cal-scroll">
+      <div class="cal" id="cal" role="table" aria-label="Jadwal live class Januari 2027"></div>
+    </div>
+    <div class="masterclass"><b>Minggu</b><span>Masterclass LBE · Kak May · 10.00</span></div>
+    <p class="note">*Total 28 sesi live class selama Januari 2027.</p>
   </div>
 </section>
 
@@ -394,6 +441,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <div class="day"><b>Rabu</b><span>19.30</span><small>WIB · Live Zoom</small></div>
         <div class="day"><b>Jumat</b><span>19.30</span><small>WIB · Live Zoom</small></div>
         <div class="day"><b>Sabtu</b><span>10.00</span><small>WIB · Live Zoom</small></div>
+        <div class="day"><b>Minggu</b><span>10.00</span><small>WIB · Live Zoom</small></div>
       </div>
       <p class="note">*Jadwal lengkap nantinya ada di highlight Instagram Vecalss dan grup belajar.</p>
     </div>
@@ -401,9 +449,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p class="eyebrow">Siapa yang bisa ikut?</p>
       <h2>Semua yang mau <span class="goldgrad">berlayar</span></h2>
       <div class="who">
-        <div class="who-row"><span class="badge">Gap Year &amp; Semi Gap</span><div><h3>SNBT 2027 · 2nd / 3rd Shot</h3><p>Kenali pola soal SNBT dari sekarang.</p></div></div>
-        <div class="who-row"><span class="badge">Kelas 12</span><div><h3>SNBT 2027</h3><p>Belajar lebih efektif dan konsisten.</p></div></div>
-        <div class="who-row"><span class="badge">Kelas 10 &amp; 11</span><div><h3>SNBT Early</h3><p>Cicil materi lebih awal, runway lebih panjang.</p></div></div>
+        <div class="who-row"><span class="badge">SNBT 2027</span><div><h3>Kelas 12</h3><p>Cicil materi lebih awal, runway lebih panjang.</p></div></div>
+        <div class="who-row"><span class="badge">2nd / 3rd Shot</span><div><h3>Gap Year &amp; Semi Gap Year</h3><p>Belajar lebih efektif dan konsisten.</p></div></div>
+        <div class="who-row"><span class="badge">SNBT 2028–2029</span><div><h3>Kelas 10 &amp; 11</h3><p>Kenali pola soal SNBT dari sekarang.</p></div></div>
       </div>
     </div>
   </div>
@@ -420,32 +468,32 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <figure class="photo-band"><img src="binocular.jpg" alt="Alumni Vecalss berpose meneropong dengan tangan" loading="lazy"><figcaption>Kampus impian sudah kelihatan</figcaption></figure>
     </div>
     <div class="passes">
-      <article class="pass feature">
-        <div class="pass-top"><span class="pass-label">Super Best Value</span><h3>Full Voyage<br>SNBT + Mandiri</h3><p>Desember — Hari-H Ujian + Ujian Mandiri</p></div>
+      <article class="pass">
+        <div class="pass-top"><span class="pass-label">Best Value</span><h3>Full Voyage<br>SNBT</h3><p>Januari — Hari-H SNBT</p></div>
         <div class="pass-body">
-          <div class="pass-row">Rute <b>DES → MANDIRI</b></div>
+          <div class="pass-row">Rute <b>JAN → HARI-H</b></div>
+          <div class="pass-row">Kelas <b>SNBT</b></div>
+          <div class="pass-row">Aset Belajar Tambahan Fundamental <b>Sudah termasuk</b></div>
+        </div>
+        <div class="pass-stub"><div class="price"><small>HARGA PAKET</small><b><em>Rp</em>1.400.000</b></div><a class="btn" href="https://bit.ly/SNBTVOYAGE2027" target="_blank" rel="noopener">Pilih</a></div>
+      </article>
+      <article class="pass feature">
+        <div class="pass-top"><span class="pass-label">Super Best Value</span><h3>Full Voyage SNBT<br>+ Ujian Mandiri</h3><p>Januari — Hari-H SNBT + Mandiri</p></div>
+        <div class="pass-body">
+          <div class="pass-row">Rute <b>JAN → MANDIRI</b></div>
           <div class="pass-row">Kelas <b>SNBT + Mandiri</b></div>
-          <div class="pass-row">Bayar <b>Sekali</b></div>
+          <div class="pass-row">Aset Belajar Tambahan Fundamental <b>Sudah termasuk</b></div>
         </div>
         <div class="pass-stub"><div class="price"><small>HARGA PAKET</small><b><em>Rp</em>2.000.000</b></div><a class="btn" href="https://bit.ly/SNBTVOYAGE2027" target="_blank" rel="noopener">Pilih</a></div>
       </article>
       <article class="pass">
-        <div class="pass-top"><span class="pass-label">Best Value</span><h3>Full Voyage<br>SNBT 2027</h3><p>Desember — Hari-H Ujian</p></div>
+        <div class="pass-top"><span class="pass-label">Cicilan / Bulan</span><h3>Short Voyage<br>Cicilan – Januari</h3><p>Mulai dari Januari dulu</p></div>
         <div class="pass-body">
-          <div class="pass-row">Rute <b>DES → HARI-H</b></div>
-          <div class="pass-row">Kelas <b>SNBT</b></div>
-          <div class="pass-row">Bayar <b>Sekali</b></div>
+          <div class="pass-row">Rute <b>JANUARI</b></div>
+          <div class="pass-row">Sesi <b>28 sesi</b></div>
+          <div class="pass-row">Aset Belajar Tambahan Fundamental <b>+Rp100.000</b></div>
         </div>
-        <div class="pass-stub"><div class="price"><small>HARGA PAKET</small><b><em>Rp</em>1.500.000</b></div><a class="btn" href="https://bit.ly/SNBTVOYAGE2027" target="_blank" rel="noopener">Pilih</a></div>
-      </article>
-      <article class="pass">
-        <div class="pass-top"><span class="pass-label">Cicilan / Bulan</span><h3>Short Voyage</h3><p>Mulai dari Desember dulu</p></div>
-        <div class="pass-body">
-          <div class="pass-row">Rute <b>DESEMBER</b></div>
-          <div class="pass-row">Sesi <b>16 sesi</b></div>
-          <div class="pass-row">Bayar <b>Per bulan</b></div>
-        </div>
-        <div class="pass-stub"><div class="price"><small>BULAN PERTAMA</small><b><em>Rp</em>300.000</b></div><a class="btn" href="https://bit.ly/SNBTVOYAGE2027" target="_blank" rel="noopener">Pilih</a></div>
+        <div class="pass-stub"><div class="price"><small>BULAN PERTAMA</small><b><em>Rp</em>350.000</b></div><a class="btn" href="https://bit.ly/SNBTVOYAGE2027" target="_blank" rel="noopener">Pilih</a></div>
       </article>
     </div>
 
@@ -453,19 +501,18 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div>
         <p class="eyebrow">Skema cicilan</p>
         <h3 style="margin-top:.8rem">Berlayar per bulan</h3>
-        <p>Pembayaran cicilan bisa mulai dari Short Voyage Desember dulu. Pembayaran batch selanjutnya akan diinfokan mentor setiap bulannya.</p>
+        <p>Pembayaran cicilan bisa mulai dari Short Voyage Januari dulu. Pembayaran batch selanjutnya akan diinfokan mentor setiap bulannya.</p>
       </div>
       <div class="tbl-wrap">
         <table>
           <thead><tr><th>Bulan</th><th>Sesi</th><th>Biaya</th></tr></thead>
           <tbody>
-            <tr><td>Desember</td><td>16 sesi</td><td>Rp300.000</td></tr>
             <tr><td>Januari</td><td>28 sesi</td><td>Rp350.000</td></tr>
             <tr><td>Februari</td><td>28 sesi</td><td>Rp350.000</td></tr>
             <tr><td>Maret</td><td>20 sesi</td><td>Rp300.000</td></tr>
             <tr><td>April</td><td>20 sesi</td><td>Rp300.000</td></tr>
           </tbody>
-          <tfoot><tr><td>Total Des–Apr</td><td>112 sesi</td><td>Rp1.600.000</td></tr></tfoot>
+          <tfoot><tr><td>Total Jan–Apr</td><td>96 sesi</td><td>Rp1.300.000</td></tr></tfoot>
         </table>
       </div>
     </div>
@@ -507,12 +554,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p>Masih ada yang bikin ragu? Ini pertanyaan yang paling sering ditanyain calon voyager.</p>
     </div>
     <div class="faq-list">
-      <details><summary>Materinya mulai dari mana?</summary><p>Dari awal! Desember kita mulai full fundamental, jadi nggak perlu takut ketinggalan meski baru mulai belajar SNBT.</p></details>
+      <details><summary>Materinya mulai dari mana?</summary><p>Dari awal! Kita mulai fundamental, jadi nggak perlu takut ketinggalan meski baru mulai belajar SNBT.</p></details>
       <details><summary>Kalau udah ikut les offline, tetap bisa ikut?</summary><p>Bisa! Program ini bisa bikin kamu lebih paham materi tertentu lewat ekosistem belajar online yang sudah proven. Ditambah akses record yang nggak kamu dapat di kelas offline.</p></details>
-      <details><summary>Kenapa harus mulai dari Desember?</summary><p>Karena Desember itu fondasi. Makin cepat mulai, makin panjang runway belajarmu menuju SNBT 2027.</p></details>
+      <details><summary>Kenapa harus mulai dari sekarang?</summary><p>Karena belajar di Vecalss itu dari fondasi. Makin cepat mulai, makin panjang runway belajarmu menuju SNBT 2027.</p></details>
       <details><summary>Tiap bulan ada tryout juga?</summary><p>Iya! Ada evaluasi tryout di akhir setiap bulan, dengan tiga kali tryout yang bisa kamu kerjakan. Semua sudah termasuk paket belajar, tanpa biaya tambahan.</p></details>
       <details><summary>Kalau lagi nggak bisa ikut kelas, gimana?</summary><p>Semua kelas direkam dan bisa ditonton ulang kapan saja. Fleksibel banget!</p></details>
-      <details><summary>Pembayarannya bisa dicicil?</summary><p>Bisa! Ambil Short Voyage Desember dulu, lalu lanjut bulan berikutnya kalau mau terus berlayar belajar serius sampai hari-H.</p></details>
+      <details><summary>Pembayarannya bisa dicicil?</summary><p>Bisa! Ambil Short Voyage Januari dulu, lalu lanjut bulan berikutnya kalau mau terus berlayar belajar serius sampai hari-H.</p></details>
     </div>
   </div>
 </section>
@@ -544,14 +591,14 @@ const ALUMNI = [
   ["Universitas Diponegoro", "", [["Najwa Naila Ramadhana","Hukum"],["Albin Khairan","Hubungan Internasional"],["Felita Khuriani Ardia","Akuntansi"],["Eva Setiana Rahmadani","Manajemen"],["Laysa Alifka","Ilmu Komunikasi"]]],
   ["Universitas Padjadjaran", "", [["Aulia Ferrenissa P.","Administrasi Bisnis"],["Dena Karyssa Dena","Psikologi"],["Aisha Fahira Wibowo","Pariwisata Bahari"],["Jovan","Administrasi Publik"],["Kayla","Teknik Geologi"],["Audrey Cynthia Bukit","Teknologi Pangan"],["Raissa Adila Sinaga","Hukum"],["Ayesha Zahra Khairunnisa","Pendidikan Dokter"]]],
   ["UNESA", "Universitas Negeri Surabaya", [["May Alifia Santoso","Teknik Metalurgi"],["Fadhiilatun Nisa","Biologi"]]],
-  ["Universitas Brawijaya", "", [["Mayliza Salwa Sumantri","Ilmu Politik"],["Adilla Raya Amelia","Ilmu Komunikasi"],["Eleora","Hukum"],["Rayva Angeline Blissfully","Administrasi Bisnis"],["Syafa Elisa","Sastra Inggris"]]],
+  ["Universitas Brawijaya", "", [["Mayliza Salwa Sumantri","Ilmu Politik"],["Adilla Raya Amelia","Ilmu Komunikasi"],["Eleora","Hukum"],["Rayva Angeline Blissfully Tambunan","Administrasi Bisnis"],["Syafa Elisa","Sastra Inggris"]]],
   ["Universitas Airlangga", "", [["Kennia Azkia","Ilmu Politik"],["Syahren Maulana Adil H.","Sistem Informasi"],["Ficky Rizki Wahyudi","Manajemen"],["Naila Wulidatul Afid","Sosiologi"]]],
   ["UNS", "Universitas Sebelas Maret", [["Marvelino Raffael Prematofourta","Ilmu Hukum"],["Vertika Shabirasalama Putri","Ilmu Hukum"]]],
   ["Universitas Udayana", "", [["Nayyara Farhana Kurnia","Fisioterapi"],["Dewa Ayu","Ilmu Komunikasi"],["Rafael Jeremiah Maxway","Kedokteran"]]],
   ["UPN Veteran Jakarta", "", [["Fathir Abdillah Susilo","Kedokteran"],["Naura Azka Mazaya","Ilmu Komunikasi"],["Mario","Kedokteran"]]],
   ["UPN Veteran Jawa Timur", "", [["Nabila","Manajemen"],["Sevi Stella Aurel","Administrasi Bisnis"]]],
   ["Universitas Andalas", "", [["Vivi Syafitri","Hukum"],["Tiara Denisa Putri","Psikologi"]]],
-  ["UNTIRTA", "Universitas Sultan Ageng Tirtayasa", [["Satura Wilbur Bramantiya","Teknik Elektro"],["Labib Fauzan",""]]],
+  ["UNTIRTA", "Universitas Sultan Ageng Tirtayasa", [["Satura Wilbur Bramantiya","Teknik Elektro"],["Labib Fauzan","Hukum"]]],
   ["Universitas Lambung Mangkurat", "", [["Asya Seftiasa","Perpajakan"],["Syifa Nur Aziza","Pendidikan Bahasa Inggris"]]],
   ["UNNES", "Universitas Negeri Semarang", [["Revalina Bica Kristina","Pendidikan Ekonomi"]]],
   ["Universitas Mataram", "", [["Fitria Ramdhani Aohana","Pendidikan Dokter"]]],
@@ -610,6 +657,18 @@ document.getElementById("q").addEventListener("input", e => renderAlumni(e.targe
 document.getElementById("quotes").innerHTML = QUOTES.map(([n, prog, score, text]) =>
   `<figure class="quote"><blockquote>${esc(text)}</blockquote><figcaption><img class="avatar" src="t/${n.toLowerCase()}.jpg" alt="Foto ${esc(n)}" width="64" height="64" loading="lazy"><div><b>${esc(n)}</b><span>${esc(prog)}</span><span class="score">${esc(score)}</span></div></figcaption></figure>`
 ).join("");
+
+const JAN = [
+  ["04","Recap",["Kak Nadiv · 19.30"]],["06","PK",["Kak Nauval · 19.30"]],["08","PM",["Kak Fathir · 19.30"]],["09","PPU · PU",["10.00 Kak Nadiv","13.00 Kak Nicho"]],["10","LBE · LBI",["10.00 Kak May","13.00 Kak Nadiv"]],
+  ["11","PBM",["Kak Nadiv · 19.30"]],["13","PK",["Kak Nauval · 19.30"]],["15","PM",["Kak Fathir · 19.30"]],["16","PPU · PU",["10.00 Kak Nadiv","13.00 Kak Nicho"]],["17","LBE · PU",["10.00 Kak May","13.00 Kak Nicho"]],
+  ["18","PBM",["Kak Nadiv · 19.30"]],["20","PK",["Kak Nauval · 19.30"]],["22","PM",["Kak Fathir · 19.30"]],["23","PPU · LBI",["10.00 Kak Nadiv","13.00 Kak Nadiv"]],["24","LBE · PU",["10.00 Kak May","13.00 Kak Nicho"]],
+  ["25","PBM",["Kak Nadiv · 19.30"]],["27","PK",["Kak Nauval · 19.30"]],["29","PM",["Kak Fathir · 19.30"]],["30","PPU · PU",["10.00 Kak Nadiv","13.00 Kak Nicho"]],["31","LBE · LBI",["10.00 Kak May","13.00 Kak Nadiv"]]
+];
+document.getElementById("cal").innerHTML =
+  ["Senin","Rabu","Jumat","Sabtu","Minggu"].map(d => `<div class="cal-h" role="columnheader">${d}</div>`).join("") +
+  JAN.map(([d, sub, lines]) => `<div class="cal-c" role="cell"><div class="cal-d"><small>JAN 2027</small><b>${d}</b></div><div class="cal-b"><strong>${esc(sub)}</strong>${lines.map(l => `<span>${esc(l)}</span>`).join("")}</div></div>`).join("");
+
 </script>
 
-</body></html>
+</body>
+</html>
